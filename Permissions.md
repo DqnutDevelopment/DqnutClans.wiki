@@ -17,7 +17,7 @@ Individual:
 - dqnutclans.leave
 - dqnutclans.accept
 - dqnutclans.deny
-- dqnutclans.chat
 - dqnutclans.setspawn
 - dqnutclans.spawn
+- dqnutclans.chat
 - dqnutclans.applications
